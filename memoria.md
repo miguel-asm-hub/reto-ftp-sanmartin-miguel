@@ -19,3 +19,13 @@ Certificado autofirmado y cifrado obligatorio para usuarios locales.
 
 ### Figura 4. Conexión FTPS
 ![Figura 4](figuras/figura4_tls.png)
+
+## Bitácora de incidencias
+
+Durante el desarrollo de esta práctica no se han producido incidencias técnicas que hayan requerido modificar el procedimiento de despliegue.
+
+La reutilización del entorno de trabajo de las prácticas anteriores ha facilitado la configuración del servicio.
+
+## Conclusión
+
+Se han configurado los tres requisitos del servidor FTP corporativo: acceso público de solo lectura, aislamiento del usuario colaborador y transferencia segura mediante FTPS.
